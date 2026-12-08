@@ -65,10 +65,14 @@ Completed the Online Resume Builder with Integrated Job Portal and received a Ce
 
 ## GitHub Stats
 
+## GitHub Stats
+
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohammedshanvc-droid&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedshanvc-droid&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
 </p>
+
+---
 
 ---
 
