@@ -2,55 +2,68 @@
 
 # Mohammed Shan VC
 
-### Full Stack Developer | Python · Django · FastAPI · MySQL
+**Full Stack Developer | Python · Django · FastAPI · MySQL**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohammed-shan-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-shan-v-c-2628a5346/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammedshanvc@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammedshanvc-droid)
 
 </div>
 
 ---
 
-## 👋 About Me
+## About
 
-I am a BCA graduate from the University of Calicut, currently training in Python Full Stack Development at HACA. I build web applications with Python, Django, FastAPI, and MySQL, with a focus on clean code, secure authentication, and a good user experience.
+Full Stack Developer with a BCA from the University of Calicut, currently completing Python Full Stack Development training at HACA. I build web applications using Python, Django, FastAPI, and MySQL, with a focus on clean code, secure authentication, and user-friendly design.
 
-I am looking for internship and entry-level opportunities where I can contribute to real-world projects and keep growing as a software developer.
-
-- 🔭 **Currently:** Advanced Python Django with Generative AI training at HACA
-- 🌱 **Learning:** REST APIs, JWT authentication, and deployment
-- 📍 **Based in:** Kerala, India
+I am seeking internship and entry-level opportunities where I can contribute to real-world projects and grow as a software engineer.
 
 ---
 
-## 🚀 Featured Projects
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| **Languages** | Python, HTML5, CSS3 |
+| **Backend & APIs** | Django, FastAPI, SQLAlchemy, REST APIs, JWT, Authentication |
+| **Frontend** | HTML5, CSS3, CSS Grid, Flexbox, Responsive Design, Django Templates |
+| **Databases** | MySQL |
+| **Tools** | Git, GitHub |
+
+---
+
+## Featured Projects
 
 | Project | Description | Stack |
 |---|---|---|
-| [**KeralaBoats**](https://github.com/mohammedshanvc-droid/KeralaBoats) | Houseboat listing and booking platform with role-based access and a JWT-protected API | FastAPI, SQLAlchemy, MySQL |
-| [**BookDiscoveryTracker**](https://github.com/mohammedshanvc-droid/BookDiscoveryTracker) | Reading tracker with book search, reading lists, and reading statistics | Django, MySQL, Open Library API |
-| [**Vehicle-Service-Management-System**](https://github.com/mohammedshanvc-droid/Vehicle-Service-Management-System) | Service center system for customers, vehicles, bookings, and service tracking | Django, MySQL |
-| [**pharmacy-management-system**](https://github.com/mohammedshanvc-droid/pharmacy-management-system) | Desktop pharmacy system for inventory, billing, and prescriptions | Python, Tkinter, MySQL |
-| [**Bankmanagementsystem**](https://github.com/mohammedshanvc-droid/Bankmanagementsystem) | Desktop banking system for accounts and transactions | Python, Tkinter |
-| [**Adidas-India-clone**](https://github.com/mohammedshanvc-droid/Adidas-India-clone) | Responsive e-commerce homepage built with modern CSS layouts | HTML5, CSS3, CSS Grid |
+| [**KeralaBoats**](https://github.com/mohammedshanvc-droid/KeralaBoats) | Houseboat listing and booking platform with role-based access, an admin dashboard, and a JWT-protected JSON API | FastAPI, SQLAlchemy, MySQL |
+| [**BookDiscoveryTracker**](https://github.com/mohammedshanvc-droid/BookDiscoveryTracker) | Reading tracker with secure authentication, Open Library search, reading lists, and statistics | Django, MySQL, Open Library API |
+| [**Vehicle-Service-Management-System**](https://github.com/mohammedshanvc-droid/Vehicle-Service-Management-System) | Service center system for managing customers, vehicles, bookings, costs, and service status | Django, MySQL |
+| [**pharmacy-management-system**](https://github.com/mohammedshanvc-droid/pharmacy-management-system) | Desktop pharmacy system for inventory, billing, prescriptions, and reporting | Python, Tkinter, MySQL |
+| [**Bankmanagementsystem**](https://github.com/mohammedshanvc-droid/Bankmanagementsystem) | Desktop banking system for account management and transactions | Python, Tkinter |
+| [**Adidas-India-clone**](https://github.com/mohammedshanvc-droid/Adidas-India-clone) | Responsive e-commerce homepage clone built with HTML, CSS Grid, and Flexbox (learning project) | HTML5, CSS3 |
 
 ---
 
-## 🛠️ Tech Stack
+## Experience
 
-**Languages:** Python · HTML5 · CSS3
+**Python Full Stack Developer Trainee (Apprenticeship)**, HACA, Kozhikode, Kerala · *Jun 2026 – Present*
+Hands-on training in advanced Python Django with Generative AI.
 
-**Backend:** Django · FastAPI · SQLAlchemy · REST APIs · JWT
-
-**Database:** MySQL
-
-**Tools:** Git · GitHub
+**Project Training**, Ofsys Educations · *Dec 2025 – Jan 2026*
+Completed the Online Resume Builder with Integrated Job Portal and received a Certificate of Project Completion.
 
 ---
 
-## 📊 GitHub Stats
+## Education
+
+**Bachelor of Computer Applications (BCA)**, ISS Arts and Science College, University of Calicut · *2023 – 2026*
+
+**Higher Secondary, Computer Science and Information Technology**, Technical Higher Secondary School · *2021 – 2023*
+
+---
+
+## GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohammedshanvc-droid&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
@@ -59,6 +72,7 @@ I am looking for internship and entry-level opportunities where I can contribute
 
 ---
 
-## 📫 Let's Connect
+## Contact
 
-I'm open to internship and entry-level opportunities. Reach me at [mohammedshanvc@gmail.com](mailto:mohammedshanvc@gmail.com) or visit my [portfolio](https://mohammed-shan-portfolio.vercel.app/).
+Open to internship and entry-level software development roles.
+📧 [mohammedshanvc@gmail.com](mailto:mohammedshanvc@gmail.com) · 🌐 [Portfolio](https://mohammed-shan-portfolio.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/mohammad-shan-v-c-2628a5346/)
