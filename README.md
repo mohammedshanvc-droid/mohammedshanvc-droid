@@ -1,151 +1,158 @@
-# 👋 Hi, I'm Mohammad Shan
+# Mohammad Shan
+
+\<h3 align="center">Full Stack Developer | Python Developer | Technology Enthusiast\</h3>
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+Enthusiast;Python+%7C+FastAPI+%7C+Django;React+%7C+JavaScript+%7C+MySQL;Building+Projects+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Full+Stack+Developer+Enthusiast;Python+%7C+FastAPI+%7C+Django;React+%7C+JavaScript+%7C+MySQL;Building+Projects+and+Learning+Every+Day)" alt="Typing SVG" />
+&#x20; \<i>"Building ideas into reality, one line of code at a time."\</i>
 \</p>
-
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:38BDF8&height=180&section=header&text=Welcome%20to%20my%20GitHub&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:0369A1,100:38BDF8\&height=180\&section=header\&text=Welcome%20to%20my%20GitHub\&fontSize=32\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35)" width="100%" /> \</p>
-
-\<p align="center">   \<a href="[https://github.com/mohammedshanvc-droid](https://github.com/mohammedshanvc-droid)">     \<img src="[https://komarev.com/ghpvc/?username=mohammedshanvc-droid&label=Profile%20Views&color=0EA5E9&style=for-the-badge](https://komarev.com/ghpvc/?username=mohammedshanvc-droid\&label=Profile%20Views\&color=0EA5E9\&style=for-the-badge)" alt="Profile views" />   \</a>   \<img src="[https://img.shields.io/badge/Developer-Full%20Stack-0284C7?style=for-the-badge](https://img.shields.io/badge/Developer-Full%20Stack-0284C7?style=for-the-badge)" alt="Developer" />   \<img src="[https://img.shields.io/badge/Status-Learning-2563EB?style=for-the-badge](https://img.shields.io/badge/Status-Learning-2563EB?style=for-the-badge)" alt="Status" /> \</p>
-
----
-
-## 🚀 About Me
-
-- 🎓 BCA Graduate.
-- 💻 Interested in Software Development and Full Stack Development.
-- 🐍 Learning Python, FastAPI and Django.
-- ⚛️ Exploring React and modern frontend development.
-- 🗄️ Working with MySQL and REST APIs.
-- 🛠️ Building practical projects to improve my development skills.
-- 🌱 Always learning new technologies and improving my coding skills.
-- 🎯 Goal: Become a professional Full Stack Developer.
-
----
-
-## 💻 Tech Stack
-
-### Backend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,django](https://skillicons.dev/icons?i=python,fastapi,django)" alt="Backend Skills" />
-\</p>
-
-### Frontend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite)" alt="Frontend Skills" />
-\</p>
-
-### Database & Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode,postman](https://skillicons.dev/icons?i=mysql,git,github,vscode,postman)" alt="Tools" />
-\</p>
-
----
-
-## 🚀 Featured Projects
-
-### 1. Construction Management System
-
-A web-based construction company management application.
-
-- Customer, staff and admin management.
-- Project management.
-- Payment request and status tracking.
-- Complaints and notifications.
-- FastAPI, Python, MySQL, SQLAlchemy and HTML/CSS.
-
-### 2. BookDiscoveryTracker
-
-A book discovery and reading progress tracking application.
-
-- Discover books using Open Library API.
-- Track Want to Read, Currently Reading and Completed books.
-- User authentication.
-- Django, Django REST Framework and MySQL.
-
-### 3. KeralaBoats – Houseboat Booking
-
-A Kerala houseboat booking web application.
-
-- Houseboat listing and exploration.
-- User registration and login.
-- Booking management.
-- Admin dashboard.
-- FastAPI, MySQL, Jinja2, HTML and CSS.
-
-### 4. Adidas India Clone
-
-A frontend website inspired by Adidas India.
-
-- Product-focused website layout.
-- Responsive design.
-- HTML, CSS and JavaScript.
-
-### 5. Task Manager
-
-A task management application.
-
-- Add and manage tasks.
-- Organised JavaScript code structure.
-- HTML, CSS and JavaScript.
-
-\<p align="center">
-&#x20; \<i>More projects and improvements coming soon!\</i>
-\</p>
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mohammedshanvc-droid&show_icons=true&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8](https://github-readme-stats.vercel.app/api?username=mohammedshanvc-droid\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=38BDF8\&icon_color=38BDF8)" alt="GitHub Stats" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedshanvc-droid&layout=compact&theme=tokyonight&hide_border=true&title_color=38BDF8](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedshanvc-droid\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=38BDF8)" alt="Top Languages" />
-\</p>
-
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=mohammedshanvc-droid&theme=tokyonight&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=mohammedshanvc-droid\&theme=tokyonight\&hide_border=true\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)" alt="GitHub Streak" />
-\</p>
-
----
-
-## 🐍 Contribution Graph
-
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/mohammedshanvc-droid/mohammedshanvc-droid/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/mohammedshanvc-droid/mohammedshanvc-droid/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake Animation" />
-\</p>
-
----
-
-## 🎯 Currently Learning
-
-- Python Full Stack Development
-- FastAPI and Django
-- React.js
-- REST API Development
-- Database Management
-- Git and GitHub
-
----
-
-## 🤝 Connect With Me
 
 \<p align="center">
 &#x20; \<a href="[https://github.com/mohammedshanvc-droid](https://github.com/mohammedshanvc-droid)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub" />
+&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/mohammedshanvc-droid](https://github.com/mohammedshanvc-droid)">
+&#x20;   \<img src="[https://img.shields.io/badge/PROJECTS-0EA5E9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/PROJECTS-0EA5E9?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/mohammedshanvc-droid](https://github.com/mohammedshanvc-droid)">
+&#x20;   \<img src="[https://img.shields.io/badge/FOLLOW-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/FOLLOW-2563EB?style=for-the-badge\&logo=github\&logoColor=white)" />
 &#x20; \</a>
 \</p>
 
 ---
 
-\<h3 align="center">💙 Thanks for visiting my profile!\</h3>
+\<table border="0">
+\<tr>
+\<td width="50%" valign="top">
+
+### 👨‍💻 About Me
+
+Hello! I'm Mohammad Shan, a BCA graduate and aspiring Full Stack Developer.
+
+I enjoy developing web applications and solving programming problems.
+
+My main focus is Python backend development using FastAPI and Django. I am also exploring React to build modern frontend applications.
+
+I love learning new technologies, building real-world projects and improving my programming knowledge.
+
+**Current Focus:**
+
+- Python Full Stack Development
+- FastAPI & Django
+- React.js
+- REST API Development
+- MySQL Database
+
+\</td> \<td width="50%" valign="middle">
+
+\<h3 align="center">My Favorite Languages\</h3>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedshanvc-droid&layout=compact&theme=tokyonight&hide_border=true&title_color=38BDF8](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedshanvc-droid\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=38BDF8)" width="100%" alt="Most used languages" /> \</p>
+
+\</td> \</tr> \</table>
+
+---
+
+\<h3 align="center">🛠️ Technologies & Tools\</h3>
 
 \<p align="center">
-&#x20; \<b>Code • Learn • Build • Repeat\</b>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
 \</p>
 
+\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" /> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" /> \</p>
+
+---
+
+\<h3 align="center">🚀 My Projects\</h3>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🏗️ Construction Management System
+
+- Customer, staff and admin modules
+- Project management
+- Payment tracking
+- Complaints and notifications
+
+**Tech:** FastAPI, Python, MySQL, SQLAlchemy
+
+\</td>
+\<td width="50%" valign="top">
+
+### 📚 BookDiscoveryTracker
+
+- Book discovery
+- Reading progress tracking
+- User authentication
+- Open Library API integration
+
+**Tech:** Django, DRF, MySQL
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🚤 KeralaBoats
+
+- Houseboat listing
+- Customer registration
+- Booking management
+- Admin dashboard
+
+**Tech:** FastAPI, MySQL, Jinja2
+
+\</td>
+\<td width="50%" valign="top">
+
+### 👟 Adidas India Clone
+
+- Product-focused website
+- Responsive frontend
+- Website UI development
+
+**Tech:** HTML, CSS, JavaScript
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### ✅ Task Manager
+
+- Task creation and management
+- Organized JavaScript modules
+- Interactive interface
+
+**Tech:** HTML, CSS, JavaScript
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<h3 align="center">📊 GitHub Statistics\</h3>
+
 \<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0369A1,100:0F172A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:38BDF8,50:0369A1,100:0F172A\&height=100\&section=footer)" width="100%" />
+&#x20; \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=mohammedshanvc-droid&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mohammedshanvc-droid\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img width="48%" src="[https://streak-stats.demolab.com?user=mohammedshanvc-droid&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mohammedshanvc-droid\&theme=tokyonight\&hide_border=true)" />
 \</p>
+
+---
+
+\<h3 align="center">👀 Profile Visitors\</h3>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=mohammedshanvc-droid&label=Profile%20Views&color=0E8EE8&style=for-the-badge](https://komarev.com/ghpvc/?username=mohammedshanvc-droid\&label=Profile%20Views\&color=0E8EE8\&style=for-the-badge)" /> \</p>
+
+---
+
+\<h3 align="center">💙 Thanks for Visiting My Profile!\</h3>
+
+\<p align="center">   \<b>Learn | Build | Innovate | Repeat\</b> \</p>
