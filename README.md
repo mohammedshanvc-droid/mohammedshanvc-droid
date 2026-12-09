@@ -48,7 +48,7 @@ My current focus is Python backend development with FastAPI and Django, along wi
 ### 📊 Most Used Languages
 
 <p align="center">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToDnhMaAEarGDFfIeNTmvd7ExV-O-_16HhS04nyvm2nQ&s=10">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVlntfAWQqC5T6sBw5oqRQfh36r_TBKKZSE1DgU1AuhQ&s=10" />
 </p>
 
 </td>
@@ -90,6 +90,8 @@ My current focus is Python backend development with FastAPI and Django, along wi
 
 ### 🏗️ Construction Management System
 
+<img src="assets/projects/construction-management.png" width="100%" alt="Construction Management System screenshot" />
+
 A construction company management application.
 
 - Customer, staff and admin modules
@@ -104,6 +106,8 @@ A construction company management application.
 <td width="50%" valign="top">
 
 ### 📚 BookDiscoveryTracker
+
+<img src="https://mohammed-shan-portfolio.vercel.app/static/image/booktrack.png" />
 
 A book discovery and reading tracker.
 
@@ -121,6 +125,8 @@ A book discovery and reading tracker.
 
 ### 🚤 KeralaBoats
 
+<img src="https://mohammed-shan-portfolio.vercel.app/static/image/keralaboats.png" />
+
 A Kerala houseboat booking demo application.
 
 - Houseboat listing and exploration
@@ -135,6 +141,8 @@ A Kerala houseboat booking demo application.
 <td width="50%" valign="top">
 
 ### 👟 Adidas India Clone
+
+<img src="https://mohammed-shan-portfolio.vercel.app/static/image/adidas-clone.png" />
 
 A frontend website inspired by Adidas India.
 
@@ -151,6 +159,8 @@ A frontend website inspired by Adidas India.
 <td width="50%" valign="top">
 
 ### ✅ Task Manager
+
+<img src="assets/projects/task-manager.png" width="100%" alt="Task Manager screenshot" />
 
 A task management application.
 
