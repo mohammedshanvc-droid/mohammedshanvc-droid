@@ -1,78 +1,146 @@
-<div align="center">
+# 👋 Hi, I'm Mohammad Shan
 
-# Mohammed Shan VC
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+Enthusiast;Python+%7C+FastAPI+%7C+Django;React+%7C+JavaScript+%7C+MySQL;Building+Projects+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Full+Stack+Developer+Enthusiast;Python+%7C+FastAPI+%7C+Django;React+%7C+JavaScript+%7C+MySQL;Building+Projects+and+Learning+Every+Day)" alt="Typing SVG" />
 
-**Full Stack Developer | Python · Django · FastAPI · MySQL**
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:38BDF8&height=180&section=header&text=Welcome%20to%20my%20GitHub&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:0369A1,100:38BDF8\&height=180\&section=header\&text=Welcome%20to%20my%20GitHub\&fontSize=32\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35)" width="100%" />
+\</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohammed-shan-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-shan-v-c-2628a5346/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammedshanvc@gmail.com)
-
-</div>
-
----
-
-## About
-
-Full Stack Developer with a BCA from the University of Calicut, currently completing Python Full Stack Development training at HACA. I build web applications using Python, Django, FastAPI, and MySQL, with a focus on clean code, secure authentication, and user-friendly design.
-
-I am seeking internship and entry-level opportunities where I can contribute to real-world projects and grow as a software engineer.
+\<p align="center">
+&#x20; \<a href="[https://github.com/mohammedshanvc-droid](https://github.com/mohammedshanvc-droid)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=mohammedshanvc-droid&label=Profile%20Views&color=0EA5E9&style=for-the-badge](https://komarev.com/ghpvc/?username=mohammedshanvc-droid\&label=Profile%20Views\&color=0EA5E9\&style=for-the-badge)" alt="Profile views" />
+&#x20; \</a>
+&#x20; \<img src="[https://img.shields.io/badge/Developer-Full%20Stack-0284C7?style=for-the-badge](https://img.shields.io/badge/Developer-Full%20Stack-0284C7?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Status-Learning-2563EB?style=for-the-badge](https://img.shields.io/badge/Status-Learning-2563EB?style=for-the-badge)" />
+\</p>
 
 ---
 
-## Technical Skills
+## 🚀 About Me
 
-| Category | Technologies |
-|---|---|
-| **Languages** | Python, HTML5, CSS3 |
-| **Backend & APIs** | Django, FastAPI, SQLAlchemy, REST APIs, JWT, Authentication |
-| **Frontend** | HTML5, CSS3, CSS Grid, Flexbox, Responsive Design, Django Templates |
-| **Databases** | MySQL |
-| **Tools** | Git, GitHub |
-
----
-
-## Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**KeralaBoats**](https://github.com/mohammedshanvc-droid/KeralaBoats) | Houseboat listing and booking platform with role-based access, an admin dashboard, and a JWT-protected JSON API | FastAPI, SQLAlchemy, MySQL |
-| [**BookDiscoveryTracker**](https://github.com/mohammedshanvc-droid/BookDiscoveryTracker) | Reading tracker with secure authentication, Open Library search, reading lists, and statistics | Django, MySQL, Open Library API |
-| [**Vehicle-Service-Management-System**](https://github.com/mohammedshanvc-droid/Vehicle-Service-Management-System) | Service center system for managing customers, vehicles, bookings, costs, and service status | Django, MySQL |
-| [**pharmacy-management-system**](https://github.com/mohammedshanvc-droid/pharmacy-management-system) | Desktop pharmacy system for inventory, billing, prescriptions, and reporting | Python, Tkinter, MySQL |
-| [**Bankmanagementsystem**](https://github.com/mohammedshanvc-droid/Bankmanagementsystem) | Desktop banking system for account management and transactions | Python, Tkinter |
-| [**Adidas-India-clone**](https://github.com/mohammedshanvc-droid/Adidas-India-clone) | Responsive e-commerce homepage clone built with HTML, CSS Grid, and Flexbox (learning project) | HTML5, CSS3 |
+- 🎓 BCA Graduate.
+- 💻 Interested in Software Development and Full Stack Development.
+- 🐍 Learning Python, FastAPI and Django.
+- ⚛️ Exploring React and modern frontend development.
+- 🗄️ Working with MySQL and REST APIs.
+- 🛠️ Building practical projects to improve my development skills.
+- 🌱 Always learning new technologies and improving my coding skills.
+- 🎯 Goal: Become a professional Full Stack Developer.
 
 ---
 
-## Experience
+## 💻 Tech Stack
 
-**Python Full Stack Developer Trainee (Apprenticeship)**, HACA, Kozhikode, Kerala · *Jun 2026 – Present*
-Hands-on training in advanced Python Django with Generative AI.
+### Backend Development
 
-**Project Training**, Ofsys Educations · *Dec 2025 – Jan 2026*
-Completed the Online Resume Builder with Integrated Job Portal and received a Certificate of Project Completion.
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,django](https://skillicons.dev/icons?i=python,fastapi,django)" />
+\</p>
 
----
+### Frontend Development
 
-## Education
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite)" />
+\</p>
 
-**Bachelor of Computer Applications (BCA)**, ISS Arts and Science College, University of Calicut · *2023 – 2026*
+### Database & Tools
 
-**Higher Secondary, Computer Science and Information Technology**, Technical Higher Secondary School · *2021 – 2023*
-
----
-
-## GitHub Stats
-
-## GitHub Stats
-
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode,postman](https://skillicons.dev/icons?i=mysql,git,github,vscode,postman)" />
+\</p>
 
 ---
 
+## 🚀 Featured Projects
+
+### 1. Construction Management System
+
+A web-based construction company management application.
+
+- Customer, staff and admin management.
+- Project management.
+- Payment request and status tracking.
+- Complaints and notifications.
+- FastAPI, Python, MySQL, SQLAlchemy and HTML/CSS.
+
+### 2. BookDiscoveryTracker
+
+A book discovery and reading progress tracking application.
+
+- Discover books using Open Library API.
+- Track Want to Read, Currently Reading and Completed books.
+- User authentication.
+- Django, Django REST Framework and MySQL.
+
+### 3. KeralaBoats – Houseboat Booking
+
+A Kerala houseboat booking web application.
+
+- Houseboat listing and exploration.
+- User registration and login.
+- Booking management.
+- Admin dashboard.
+- FastAPI, MySQL, Jinja2, HTML and CSS.
+
+### 4. Adidas India Clone
+
+A frontend website inspired by Adidas India.
+
+- Product-focused website layout.
+- Responsive design.
+- HTML, CSS and JavaScript.
+
+### 5. Task Manager
+
+A task management application.
+
+- Add and manage tasks.
+- Organised JavaScript code structure.
+- HTML, CSS and JavaScript.
+
+\<p align="center">
+&#x20; \<i>More projects and improvements coming soon!\</i>
+\</p>
+
 ---
 
-## Contact
+## 📊 GitHub Statistics
 
-Open to internship and entry-level software development roles.
-📧 [mohammedshanvc@gmail.com](mailto:mohammedshanvc@gmail.com) · 🌐 [Portfolio](https://mohammed-shan-portfolio.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/mohammad-shan-v-c-2628a5346/)
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mohammedshanvc-droid&show_icons=true&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8](https://github-readme-stats.vercel.app/api?username=mohammedshanvc-droid\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=38BDF8\&icon_color=38BDF8)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedshanvc-droid&layout=compact&theme=tokyonight&hide_border=true&title_color=38BDF8](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedshanvc-droid\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=38BDF8)" /> \</p>
+
+\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=mohammedshanvc-droid&theme=tokyonight&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=mohammedshanvc-droid\&theme=tokyonight\&hide_border=true\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)" /> \</p>
+
+---
+
+## 🐍 Contribution Graph
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/mohammedshanvc-droid/mohammedshanvc-droid/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/mohammedshanvc-droid/mohammedshanvc-droid/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution snake animation" /> \</p>
+
+---
+
+## 🎯 Currently Learning
+
+- Python Full Stack Development
+- FastAPI and Django
+- React.js
+- REST API Development
+- Database Management
+- Git and GitHub
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">   \<a href="[https://github.com/mohammedshanvc-droid](https://github.com/mohammedshanvc-droid)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \### 💙 Thanks for visiting my profile!
+&#x20; \<br/>
+&#x20; \<b>Code • Learn • Build • Repeat\</b>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0369A1,100:0F172A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:38BDF8,50:0369A1,100:0F172A\&height=100\&section=footer)" width="100%" />
+\</p>
