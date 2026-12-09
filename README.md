@@ -48,7 +48,7 @@ My current focus is Python backend development with FastAPI and Django, along wi
 ### 📊 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedshanvc-droid&layout=compact&theme=tokyonight&hide_border=true&title_color=38BDF8&bg_color=0D1117" width="100%" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToDnhMaAEarGDFfIeNTmvd7ExV-O-_16HhS04nyvm2nQ&s=10">
 </p>
 
 </td>
