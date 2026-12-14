@@ -69,11 +69,8 @@ Hands-on training in advanced Python Django with Gen AI.
 
 ---
 
-## 🤝 Volunteering
 
-**NSS (National Service Scheme)**, ISS Arts and Science College
 
----
 
 ## 📫 Contact
 
